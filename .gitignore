@@ -4,3 +4,5 @@
 .env.*
 *.zip
 node_modules/
+.cursor/skills/verify-zhiyang/runs/
+.cursor/skills/verify-zhiyang/current-run.json
